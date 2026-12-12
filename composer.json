@@ -1,0 +1,12 @@
+{
+    "name": "kartinov/moodle-report-teste",
+    "description": "Teste plugin for Moodle 5.3+ LTS.",
+    "type": "moodle-report",
+    "license": "GPL-3.0-or-later",
+    "require": {
+        "php": ">=8.3"
+    },
+    "extra": {
+        "installer-name": "teste"
+    }
+}
